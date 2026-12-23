@@ -1,5 +1,11 @@
-streamlit
-pandas
-lightgbm
-sentence-transformers
-scikit-learn
+streamlit>=1.52
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.6
+altair>=5.3
+SudachiPy>=0.6.9
+SudachiDict-core
+networkx>=3.2
+wordcloud>=1.9.4
+matplotlib-fontja>=1.0
+openpyxl>=3.1
